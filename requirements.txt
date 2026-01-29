@@ -1,0 +1,10 @@
+pymongo
+qdrant-client==1.16.2
+pydantic
+sentence-transformers
+torch
+dotenv
+fastapi
+uvicorn
+logging
+google-genai
